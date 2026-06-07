@@ -1,0 +1,68 @@
+
+========================================
+RAPPORT FINAL DU PROJET
+CLASSIFICATION DES PAYS SELON LEUR STABILITÉ ÉNERGÉTIQUE
+========================================
+
+1. RÉSUMÉ EXÉCUTIF
+------------------
+Ce projet a développé un modèle de Support Vector Machines (SVM) pour classifier 
+les pays selon leur stabilité énergétique. Basé sur 5 indicateurs clés 
+(accès à l'électricité, part des renouvelables, PIB par habitant, 
+importations énergétiques, consommation énergétique), le modèle atteint 
+une accuracy de 92.7% sur l'ensemble de test.
+
+2. PRINCIPAUX RÉSULTATS
+-----------------------
+- Accuracy (test) : 92.7%
+- F1-Score : 0.926
+- AUC (ROC) : 0.996
+- Nombre de pays analysés : 217
+- Pays stables : 108
+- Pays instables : 109
+
+3. PAYS LES PLUS STABLES
+------------------------
+1. Islande (score: 1.000) - 100% accès, 82.4% renouvelables
+2. Gabon (score: 0.988) - 94% accès, 91.3% renouvelables
+3. Norvège (score: 0.899) - 100% accès, 61.4% renouvelables
+4. Bhoutan (score: 0.886) - 100% accès, 82.5% renouvelables
+5. Suède (score: 0.875) - 100% accès, 57.9% renouvelables
+
+4. PAYS LES PLUS INSTABLES
+--------------------------
+1. Soudan du Sud (score: 0.000) - 5% accès
+2. Malawi (score: 0.222) - 16% accès
+3. Burundi (score: 0.251) - 12% accès
+4. Papouasie-Nouvelle-Guinée (score: 0.262) - 20% accès
+5. Burkina Faso (score: 0.278) - 22% accès
+
+5. VARIABLES LES PLUS INFLUENTES
+-------------------------------
+D'après l'analyse, les variables les plus déterminantes sont :
+- Accès à l'électricité
+- PIB par habitant
+- Importations énergétiques
+
+6. LIMITES ET PERSPECTIVES
+--------------------------
+Limites :
+- Données basées sur la dernière année disponible
+- Certains pays manquent de données historiques
+- La stabilité énergétique est un concept multidimensionnel
+
+Perspectives :
+- Intégrer l'évolution temporelle (tendances)
+- Ajouter des variables géopolitiques
+- Tester d'autres algorithmes (Random Forest, XGBoost)
+
+7. CONCLUSION
+-------------
+Le modèle SVM développé démontre d'excellentes performances avec une accuracy 
+de 92.7%. Il constitue un outil pertinent pour l'évaluation et la classification 
+de la stabilité énergétique des pays, pouvant aider les décideurs à identifier 
+les nations à risque et orienter les investissements.
+
+========================================
+FIN DU RAPPORT
+========================================

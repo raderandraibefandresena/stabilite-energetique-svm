@@ -1,0 +1,5 @@
+# Créer .gitignore
+echo "venv_energy/" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".vscode/" >> .gitignore

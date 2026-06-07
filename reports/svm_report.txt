@@ -1,0 +1,51 @@
+
+========================================
+RAPPORT SVM - STABILITÉ ÉNERGÉTIQUE
+========================================
+
+PARAMÈTRES DU MODÈLE
+--------------------
+- Algorithme: Support Vector Machine (SVM)
+- Kernel: rbf
+- C (régularisation): 10
+- Gamma: 0.1
+
+PERFORMANCES
+------------
+- Accuracy (entraînement): 0.969 (96.9%)
+- Accuracy (test): 0.964 (96.4%)
+- F1-Score (test): 0.963
+- Validation croisée (5 folds): 0.916 (±0.073)
+
+FEATURES UTILISÉES
+------------------
+1. ACCES_ELECTRICITE : Accès à l'électricité (%)
+2. ENERGIE_RENOUVELABLE : Part des énergies renouvelables (%)
+3. PIB_PAR_CAPITA : PIB par habitant (USD)
+4. IMPORT_ENERGIE : Dépendance aux importations (%)
+5. CONSO_ENERGIE_PCAP : Consommation énergétique par habitant
+
+MATRICE DE CONFUSION
+--------------------
+                 Prédit
+              Instable  Stable
+Vérité Instable    27       1
+Vérité Stable      1       26
+
+INTERPRÉTATION
+--------------
+Le modèle SVM atteint une accuracy de 96.4% sur le test set.
+La matrice de confusion montre que le modèle classifie correctement 
+les pays stables et instables.
+
+LIMITES
+-------
+- Données basées sur la dernière année disponible uniquement
+- Certains pays manquent de données historiques
+- La stabilité énergétique est un concept multidimensionnel
+
+PERSPECTIVES
+------------
+- Intégrer les tendances temporelles
+- Ajouter des données géopolitiques
+- Tester d'autres algorithmes (Random Forest, XGBoost)
